@@ -55,7 +55,7 @@ export const translations = {
           "description": "Game built spec-first with the Kiro AI coding tool: testable acceptance criteria, a design doc and a task plan, with AI-generated code validated task by task and tests run before each commit. A deterministic 60 tick/s fixed-point simulation replays runs exactly from input logs, and seeded property tests verify every generated stage is solvable. Placed in the top 3 of 50 participants.",
           "technologies": "JavaScript, Node.js, Kiro",
           "github": "https://github.com/RimaNafougui/Ghostly-Echoes",
-          "url": null
+          "url": "https://rimanafougui.github.io/Ghostly-Echoes/"
         },
         "project3": {
           "title": "ArXiv RAG Research Assistant",
@@ -216,7 +216,7 @@ export const translations = {
           "description": "Jeu conçu à partir de spécifications avec l'outil de codage IA Kiro : critères d'acceptation testables, document de conception et plan de tâches, avec validation du code généré par l'IA tâche par tâche et tests exécutés avant chaque commit. Une simulation déterministe à virgule fixe de 60 ticks par seconde rejoue chaque partie à l'identique à partir des entrées, et des tests de propriétés vérifient que chaque niveau généré est soluble. Top 3 sur 50 participants.",
           "technologies": "JavaScript, Node.js, Kiro",
           "github": "https://github.com/RimaNafougui/Ghostly-Echoes",
-          "url": null
+          "url": "https://rimanafougui.github.io/Ghostly-Echoes/"
         },
         "project3": {
           "title": "Assistant de recherche ArXiv RAG",
