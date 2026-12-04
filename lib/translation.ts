@@ -18,7 +18,7 @@ export const translations = {
       "ctaResume": "Download Resume"
     },
     "about": {
-      "text": "I grew up speaking French and Arabic, and I am currently learning Mandarin. I chose tech for the freedom to build things on my own terms. I finished a DEC in Computer Science Technology (Web and Mobile) at Collège Ahuntsic in May 2026 and am now in my first year of Computer Science at the University of Montreal, on an accelerated path (15 credits exempted), with a B.Sc. expected in December 2028."
+      "text": "I grew up speaking French and Arabic, and I am currently learning Mandarin. I chose tech for the freedom to build things on my own terms. I finished a DEC in Computer Science Technology (Web and Mobile) at Collège Ahuntsic in May 2026 and am now in my first year of Computer Science at the University of Montreal, on an accelerated path (15 credits exempted), with a B.Sc. expected in December 2028. In October 2026 I received the Bourse d'ascension Desjardins ($5,000)."
     },
     "skills": {
       "title": "Skills",
@@ -36,12 +36,26 @@ export const translations = {
         "liveDemo": "Live demo"
       },
       "items": {
+        "tagstream": {
+          "title": "tagstream: High-Speed News-to-Ticker Tagger",
+          "description": "C++20 stream tagger that tags headlines with companies from the SEC ticker list, using a hand-written Aho-Corasick automaton: 10,398 names matched at 2.1M lines per second, about 1,770x faster than a naive baseline. A flat transition table traded 28 MB of memory for 1.77x throughput. 29 GoogleTest tests, including property tests against a naive matcher, run in CI under AddressSanitizer and UBSan.",
+          "technologies": "C++20, CMake, GoogleTest, GitHub Actions",
+          "github": "https://github.com/RimaNafougui/tagstream",
+          "url": null
+        },
         "project1": {
           "title": "RCapsule: AI Wardrobe Platform",
           "description": "Full-stack wardrobe platform with weather-aware AI outfit recommendations, Stripe subscription billing, AWS Lambda background removal, and a Chrome extension for importing items from shopping sites.",
           "technologies": "Next.js 16, React 19, TypeScript, PostgreSQL, Supabase, Stripe, AWS Lambda, Redis, OpenAI API",
           "github": "https://github.com/RimaNafougui/rcapsule",
           "url": "https://rcapsule.com"
+        },
+        "ghostlyEchoes": {
+          "title": "Ghostly Echoes: Top 3, AWS Workshop",
+          "description": "Game built spec-first with the Kiro AI coding tool: testable acceptance criteria, a design doc and a task plan, with AI-generated code validated task by task and tests run before each commit. A deterministic 60 tick/s fixed-point simulation replays runs exactly from input logs, and seeded property tests verify every generated stage is solvable. Placed in the top 3 of 50 participants.",
+          "technologies": "JavaScript, Node.js, Kiro",
+          "github": "https://github.com/RimaNafougui/Ghostly-Echoes",
+          "url": null
         },
         "project3": {
           "title": "ArXiv RAG Research Assistant",
@@ -101,7 +115,7 @@ export const translations = {
           "position": "Programming Tutor",
           "company": "Ahuntsic College",
           "duration": "May 2025 – May 2026",
-          "description": "One of 4 students selected by the college to tutor peers. Taught data structures and algorithms (Big-O, recursion) to 15+ students in Java, Python and SQL, raising average grades by 10 to 15%.",
+          "description": "One of 4 students selected by the college to tutor peers. Taught algorithms and, above all, object-oriented programming to 15+ students in Java, Python and SQL, raising average grades by 10 to 15%.",
           "reference": "Professional Reference Available"
         },
         {
@@ -131,7 +145,7 @@ export const translations = {
           "position": "Calculum, Competitive Programming Club",
           "company": "University of Montreal",
           "duration": "September 2026 – Present",
-          "description": "Qualified for the 2026 ICPC North America Qualifier. Practicing algorithms in C++ and Python on Kattis, and in C++ on Codeforces.",
+          "description": "Competed in the 2026 ICPC North America East Division Regional. Practicing algorithms in C++ and Python on Kattis, and in C++ on Codeforces.",
           "reference": ""
         },
         {
@@ -165,7 +179,7 @@ export const translations = {
       "ctaResume": "Télécharger le CV"
     },
     "about": {
-      "text": "J'ai grandi en parlant français et arabe, et j'apprends actuellement le mandarin. J'ai choisi la tech pour la liberté de construire des choses selon mes propres termes. J'ai terminé un DEC en techniques de l'informatique (Web et mobile) au Collège Ahuntsic en mai 2026 et je suis maintenant en première année d'informatique à l'Université de Montréal, par un cheminement accéléré (15 crédits exemptés), avec un baccalauréat prévu en décembre 2028."
+      "text": "J'ai grandi en parlant français et arabe, et j'apprends actuellement le mandarin. J'ai choisi la tech pour la liberté de construire des choses selon mes propres termes. J'ai terminé un DEC en techniques de l'informatique (Web et mobile) au Collège Ahuntsic en mai 2026 et je suis maintenant en première année d'informatique à l'Université de Montréal, par un cheminement accéléré (15 crédits exemptés), avec un baccalauréat prévu en décembre 2028. En octobre 2026, j'ai reçu la Bourse d'ascension Desjardins (5 000 $)."
     },
     "skills": {
       "title": "Compétences",
@@ -183,12 +197,26 @@ export const translations = {
         "liveDemo": "Démo en ligne"
       },
       "items": {
+        "tagstream": {
+          "title": "tagstream : Étiqueteur de nouvelles par symbole boursier",
+          "description": "Outil C++20 qui étiquette des manchettes avec les entreprises de la liste des symboles de la SEC, grâce à un automate Aho-Corasick écrit à la main : 10 398 noms reconnus à 2,1 millions de lignes par seconde, environ 1 770 fois plus rapide qu'une approche naïve. Une table de transitions plate échange 28 Mo de mémoire contre un débit 1,77 fois plus élevé. 29 tests GoogleTest, dont des tests de propriétés contre un algorithme naïf, exécutés en CI sous AddressSanitizer et UBSan.",
+          "technologies": "C++20, CMake, GoogleTest, GitHub Actions",
+          "github": "https://github.com/RimaNafougui/tagstream",
+          "url": null
+        },
         "project1": {
           "title": "RCapsule : Plateforme de garde-robe IA",
           "description": "Plateforme full-stack de garde-robe avec recommandations de tenues par IA selon la météo, facturation par abonnement Stripe, suppression d'arrière-plan sur AWS Lambda et extension Chrome pour importer des articles depuis des sites de magasinage.",
           "technologies": "Next.js 16, React 19, TypeScript, PostgreSQL, Supabase, Stripe, AWS Lambda, Redis, OpenAI API",
           "github": "https://github.com/RimaNafougui/rcapsule",
           "url": "https://rcapsule.com"
+        },
+        "ghostlyEchoes": {
+          "title": "Ghostly Echoes : Top 3, atelier AWS",
+          "description": "Jeu conçu à partir de spécifications avec l'outil de codage IA Kiro : critères d'acceptation testables, document de conception et plan de tâches, avec validation du code généré par l'IA tâche par tâche et tests exécutés avant chaque commit. Une simulation déterministe à virgule fixe de 60 ticks par seconde rejoue chaque partie à l'identique à partir des entrées, et des tests de propriétés vérifient que chaque niveau généré est soluble. Top 3 sur 50 participants.",
+          "technologies": "JavaScript, Node.js, Kiro",
+          "github": "https://github.com/RimaNafougui/Ghostly-Echoes",
+          "url": null
         },
         "project3": {
           "title": "Assistant de recherche ArXiv RAG",
@@ -248,7 +276,7 @@ export const translations = {
           "position": "Tutrice en programmation",
           "company": "Collège Ahuntsic",
           "duration": "Mai 2025 – Mai 2026",
-          "description": "Une des 4 étudiantes sélectionnées par le collège pour encadrer leurs pairs. Enseignement des structures de données et des algorithmes (notation grand O, récursivité) à 15+ étudiants en Java, Python et SQL, avec une hausse des moyennes de 10 à 15 %.",
+          "description": "Une des 4 étudiantes sélectionnées par le collège pour encadrer leurs pairs. Enseignement des algorithmes et, surtout, de la programmation orientée objet à 15+ étudiants en Java, Python et SQL, avec une hausse des moyennes de 10 à 15 %.",
           "reference": "Référence professionnelle disponible"
         },
         {
@@ -278,7 +306,7 @@ export const translations = {
           "position": "Calculum, Club de programmation compétitive",
           "company": "Université de Montréal",
           "duration": "Septembre 2026 – Présent",
-          "description": "Qualifiée pour les qualifications nord-américaines de l'ICPC 2026. Pratique des algorithmes en C++ et Python sur Kattis, et en C++ sur Codeforces.",
+          "description": "Participation au concours régional de la division Est de l'ICPC Amérique du Nord 2026. Pratique des algorithmes en C++ et Python sur Kattis, et en C++ sur Codeforces.",
           "reference": ""
         },
         {
